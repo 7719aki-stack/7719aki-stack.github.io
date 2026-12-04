@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://7719aki-stack.github.io/sitemap.xml
